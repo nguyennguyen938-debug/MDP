@@ -1,4 +1,4 @@
-"""Shared dataclasses for TestGenRL."""
+"""Shared dataclasses for the testgenrl package."""
 
 from __future__ import annotations
 

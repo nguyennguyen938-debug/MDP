@@ -1,4 +1,4 @@
-"""Run the full two-provider TestGenRL MVP experiment."""
+"""Run the full two-provider MVP experiment."""
 
 from __future__ import annotations
 

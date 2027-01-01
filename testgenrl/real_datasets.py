@@ -1,4 +1,4 @@
-"""Import real Python benchmark datasets into TestGenRL subjects."""
+"""Import real Python benchmark datasets as subjects."""
 
 from __future__ import annotations
 

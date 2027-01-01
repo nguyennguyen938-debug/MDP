@@ -1,4 +1,4 @@
-"""TestGenRL: cost-aware MDP planning for LLM-based test generation."""
+"""Budget-constrained MDP planning for LLM-based test generation."""
 
 from .actions import Action
 from .models import Budget, ProgramSubject

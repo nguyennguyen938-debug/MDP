@@ -1,4 +1,4 @@
-"""Checks for the statistics and the LinUCB baseline added in response to the reviews."""
+"""Checks for the summary statistics helpers and the LinUCB baseline."""
 
 from __future__ import annotations
 

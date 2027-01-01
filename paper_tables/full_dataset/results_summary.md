@@ -1,4 +1,4 @@
-# TestGenRL Experiment Summary
+# Experiment Summary
 
 - Event episodes aggregated: 12600
 - Providers: gemini, openai

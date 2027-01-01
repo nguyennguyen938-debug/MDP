@@ -1,4 +1,4 @@
-"""Run TestGenRL experiment matrices for paper result tables."""
+"""Run experiment matrices for the result tables."""
 
 from __future__ import annotations
 

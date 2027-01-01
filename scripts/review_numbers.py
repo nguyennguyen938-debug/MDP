@@ -1,4 +1,4 @@
-"""Numbers added for the reviews: Wilson intervals, exact McNemar tests, the CQL-weight table,
+"""Summary statistics: Wilson intervals, exact McNemar tests, the CQL-weight table,
 and the LinUCB rows, recomputed from the replay logs in dqn_eval/.
 
     python scripts/review_numbers.py [dqn_eval]
@@ -61,7 +61,7 @@ def mean(values) -> float:
 
 
 def coverage(e: list[dict]) -> float:
-    """The paper's coverage: cumulative coverage delta, capped at 1 per subject."""
+    """Coverage metric: cumulative coverage delta, capped at 1 per subject."""
     return min(1.0, sum(r["result"]["coverage_delta"] for r in e))
 
 

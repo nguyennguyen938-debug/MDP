@@ -1,3 +1,3 @@
 # Runs
 
-Live `runs/full_dataset/` provider-cache directories were not copied into this submission artifact. The replay/audit logs used by the paper are included under `results/full_dataset/`.
+Live `runs/full_dataset/` provider-cache directories are not included. The replay/audit logs are under `results/full_dataset/`.
