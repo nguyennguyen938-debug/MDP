@@ -1,4 +1,4 @@
-"""Command-line interface for TestGenRL."""
+"""Command-line interface for the testgenrl package."""
 
 from __future__ import annotations
 

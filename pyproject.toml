@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "testgenrl"
 version = "0.1.0"
-description = "MDP-guided reinforcement learning for cost-aware LLM-based test generation."
+description = "Budget-constrained MDP planning for LLM-based test generation experiments."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []

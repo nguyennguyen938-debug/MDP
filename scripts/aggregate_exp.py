@@ -1,4 +1,4 @@
-"""Aggregate TestGenRL experiment logs into paper tables and PGFPlots figures."""
+"""Aggregate experiment logs into result tables and PGFPlots figures."""
 
 from __future__ import annotations
 
@@ -663,7 +663,7 @@ def write_figures(out: Path, metrics_rows: list[dict[str, Any]], raw_rows: list[
 
 def write_summary(out: Path, rows: list[dict[str, Any]]) -> None:
     lines = [
-        "# TestGenRL Experiment Summary",
+        "# Experiment Summary",
         "",
         f"- Event episodes aggregated: {len(rows)}",
         f"- Providers: {', '.join(sorted({row['provider'] for row in rows}))}",

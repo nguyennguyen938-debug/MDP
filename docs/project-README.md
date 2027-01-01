@@ -1,6 +1,6 @@
-# TestGenRL
+# testgenrl
 
-`TestGenRL` is a Python research framework for modeling LLM-based test generation as a budget-constrained MDP. It includes subject loading, state construction, valid-action masking, cached LLM-style executors, event logging, baseline planners, replay-based DQN training, and report generation for cost-aware failure discovery experiments.
+`testgenrl` is a Python research framework for modeling LLM-based test generation as a budget-constrained MDP. It includes subject loading, state construction, valid-action masking, cached LLM-style executors, event logging, baseline planners, replay-based DQN training, and report generation for cost-aware failure discovery experiments.
 
 Quick smoke run:
 
@@ -23,9 +23,9 @@ python3 scripts/full_run.py
 ```
 
 The full run uses `gpt-4o-mini` and `gemini-2.5-flash-lite`, prepopulates provider-specific caches in live mode, then evaluates from replay cache only.
-If the environment variables are absent, TestGenRL falls back to `keys/openai.md` and `keys/gemini.md`.
+If the environment variables are absent, the package falls back to `keys/openai.md` and `keys/gemini.md`.
 
-Experiment tables and plots for the paper:
+Experiment tables and plots:
 
 ```bash
 python3 scripts/exp_run.py

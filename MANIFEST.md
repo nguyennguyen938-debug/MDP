@@ -1,16 +1,16 @@
-# TestGenRL Artifact Manifest
+# Repository Manifest
 
-## Included From Repository
+## Included
 
-- `testgenrl/` -> `testgenrl/`
-- `scripts/` -> `scripts/`
-- `tests/` -> `tests/` (in-scope subset: `test_core`, `test_exp_scripts`, `test_integration`)
-- `configs/` -> `configs/`
-- `data/` -> `data/`
-- `models/full_dataset/` -> `models/full_dataset/`
-- `results/full_dataset/` -> `results/full_dataset/`
-- `dqn_eval/` -> `dqn_eval/` (held-out evaluation backing the paper's reported numbers)
-- `paper_tables/full_dataset/` -> `paper_tables/full_dataset/`
+- `testgenrl/`
+- `scripts/`
+- `tests/`
+- `configs/`
+- `data/`
+- `models/full_dataset/`
+- `results/full_dataset/`
+- `dqn_eval/` (held-out evaluation)
+- `paper_tables/full_dataset/`
 
 ## Excluded
 
@@ -20,4 +20,4 @@
 
 ## Notes
 
-The artifact preserves final replay-only logs and derived tables. Rebuilding provider caches requires fresh credentials and is outside this staged submission package.
+The repository keeps the final replay-only logs and derived tables. Rebuilding provider caches requires provider credentials.
